@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37827.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Camerasample", "Camerasample.csproj", "{8F3A2C51-7B94-4E2D-9C11-6A5D8F0E3B72}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F3A2C51-7B94-4E2D-9C11-6A5D8F0E3B72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F3A2C51-7B94-4E2D-9C11-6A5D8F0E3B72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F3A2C51-7B94-4E2D-9C11-6A5D8F0E3B72}.Debug|x64.ActiveCfg = Debug|x64
+		{8F3A2C51-7B94-4E2D-9C11-6A5D8F0E3B72}.Debug|x64.Build.0 = Debug|x64
+		{8F3A2C51-7B94-4E2D-9C11-6A5D8F0E3B72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F3A2C51-7B94-4E2D-9C11-6A5D8F0E3B72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F3A2C51-7B94-4E2D-9C11-6A5D8F0E3B72}.Release|x64.ActiveCfg = Release|x64
+		{8F3A2C51-7B94-4E2D-9C11-6A5D8F0E3B72}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ECAFFF0E-F959-4AA3-9277-2F43E5252E9D}
+	EndGlobalSection
+EndGlobal
